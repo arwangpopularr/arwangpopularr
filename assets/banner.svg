@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ArWang — Offensive Security · AI Security · Builder">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e5243b" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#e5243b" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#7a0a14" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#07080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5243b" stop-opacity="0"/>
+      <stop offset="0.85" stop-color="#e5243b" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ff4d5e" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="neon" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="320" rx="6"/></clipPath>
+    <style>
+      .t { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .m { font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace; }
+      .sweep { animation: sweep 6s linear infinite; }
+      .blink { animation: blink 1.2s steps(1) infinite; }
+      .ghost-r { animation: gr 7s steps(1) infinite; }
+      .ghost-g { animation: gg 7s steps(1) infinite; }
+      @keyframes sweep { from { transform: translateY(-120px); } to { transform: translateY(340px); } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes gr { 0%, 92%, 100% { transform: translate(0, 0); opacity: 0; } 93% { transform: translate(-5px, 0); opacity: 0.85; } 95% { transform: translate(4px, 1px); opacity: 0.85; } 97% { transform: translate(-2px, 0); opacity: 0.6; } }
+      @keyframes gg { 0%, 92%, 100% { transform: translate(0, 0); opacity: 0; } 93% { transform: translate(5px, 0); opacity: 0.75; } 95% { transform: translate(-4px, -1px); opacity: 0.75; } 97% { transform: translate(2px, 0); opacity: 0.5; } }
+      @media (prefers-reduced-motion: reduce) { .sweep, .blink, .ghost-r, .ghost-g { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#07080a"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+    <rect class="sweep" x="0" y="0" width="1200" height="110" fill="url(#sweep)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="6" fill="none" stroke="#e5243b" stroke-opacity="0.35"/>
+
+  <!-- lock-on brackets -->
+  <g stroke="#e5243b" stroke-width="3" fill="none">
+    <path d="M18 52V18H52"/>
+    <path d="M1148 18H1182V52"/>
+    <path d="M18 268V302H52"/>
+    <path d="M1148 302H1182V268"/>
+  </g>
+
+  <!-- HUD readouts -->
+  <g class="m" font-size="14" letter-spacing="2" fill="#9a9ba6">
+    <circle class="blink" cx="44" cy="44" r="4" fill="#e5243b"/>
+    <text x="58" y="49" fill="#e5243b">SYS.ONLINE</text>
+    <text x="1152" y="49" text-anchor="end">NODE // TH</text>
+    <text x="44" y="284">[ AUTHORIZED SCOPE ONLY ]</text>
+    <text x="1152" y="284" text-anchor="end" fill="#d4a24c">OFFSEC · AISEC</text>
+  </g>
+
+  <!-- title with glitch ghosts -->
+  <g class="t" font-size="104" font-weight="800" letter-spacing="14" text-anchor="middle">
+    <text class="ghost-r" x="600" y="168" fill="#e5243b">ARWANG</text>
+    <text class="ghost-g" x="600" y="168" fill="#d4a24c">ARWANG</text>
+    <text x="600" y="168" fill="#ffffff" filter="url(#neon)">ARWANG</text>
+  </g>
+  <rect x="470" y="190" width="260" height="3" fill="#e5243b"/>
+  <text class="t" x="600" y="232" font-size="21" font-weight="600" letter-spacing="6" text-anchor="middle" fill="#d4a24c">OFFENSIVE SECURITY · AI SECURITY · BUILDER</text>
+</svg>

@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050507,45:5c0711,100:e5243b&height=230&section=header&text=ArWang&fontSize=86&fontColor=ffffff&fontAlignY=36&desc=Offensive%20Security%20%C2%B7%20AI%20Security%20%C2%B7%20Builder&descSize=18&descAlignY=58&descColor=d4a24c&animation=fadeIn" alt="ArWang" width="100%"/>
+  <img src="assets/banner.svg" alt="ArWang — Offensive Security · AI Security · Builder" width="100%"/>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arwangpopularr&label=PROFILE%20VIEWS&color=e5243b&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=arwangpopularr&base=435&label=PROFILE%20VIEWS&color=e5243b&style=for-the-badge" alt="profile views"/>
   <img src="https://img.shields.io/badge/STATUS-ONLINE-d4a24c?style=for-the-badge&labelColor=0b0b0d" alt="status"/>
   <img src="https://img.shields.io/badge/BASE-THAILAND-e5243b?style=for-the-badge&labelColor=0b0b0d" alt="base"/>
 </p>
@@ -113,7 +113,5 @@
 
 <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&size=14&duration=3000&pause=1200&color=D4A24C&center=true&vCenter=true&width=520&lines=break+it+%C2%B7+prove+it+%C2%B7+report+it+%E2%80%94+authorized+scope+only" alt="motto"/>
+  <img src="assets/footer.svg" alt="break it · prove it · report it — authorized scope only" width="100%"/>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e5243b,55:5c0711,100:050507&height=120&section=footer" width="100%" alt="footer"/>

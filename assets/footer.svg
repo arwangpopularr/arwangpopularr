@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="break it · prove it · report it — authorized scope only">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e5243b" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5243b" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e5243b" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#e5243b" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="110" rx="6"/></clipPath>
+    <style>
+      .m { font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace; }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="110" fill="#07080a"/>
+    <rect width="1200" height="110" fill="url(#grid)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="109" rx="6" fill="none" stroke="#e5243b" stroke-opacity="0.3"/>
+  <rect x="300" y="0" width="600" height="2" fill="url(#fade)"/>
+  <g stroke="#e5243b" stroke-width="3" fill="none">
+    <path d="M16 40V16H40"/><path d="M1160 16H1184V40"/>
+    <path d="M16 70V94H40"/><path d="M1160 94H1184V70"/>
+  </g>
+  <text class="m" x="600" y="61" font-size="19" letter-spacing="3" text-anchor="middle" fill="#d4a24c">break it · prove it · report it<tspan fill="#9a9ba6"> — authorized scope only</tspan><tspan class="caret" fill="#e5243b"> _</tspan></text>
+</svg>
