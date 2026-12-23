@@ -1,6 +1,6 @@
 name: snake
 
-# Draws the contribution snake in the profile's crimson/gold palette and
+# Draws the contribution snake in the profile's red and off-white palette and
 # publishes it to the `output` branch, where README.md reads it from.
 on:
   schedule:
@@ -23,8 +23,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?palette=github-light&color_snake=#e5243b&color_dots=#ebedf0,#f5c2c8,#ec7a87,#d4142a,#7a0a14
-            dist/snake-dark.svg?palette=github-dark&color_snake=#d4a24c&color_dots=#161b22,#3a0a12,#7a0a14,#c8162a,#ff4d5e
+            dist/snake.svg?palette=github-light&color_snake=#0a0a0b&color_dots=#e6e3dc,#f0b5b5,#e87272,#c9252d,#a10f18
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f3f1eb&color_dots=#1c1c20,#4a1a1c,#8a2a2c,#c93a3b,#ff4a4a
 
       - name: publish to output branch
         # crazy-max/ghaction-github-pages v4.2.0, pinned by commit
